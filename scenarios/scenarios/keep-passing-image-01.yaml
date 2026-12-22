@@ -1,0 +1,15 @@
+id: keep-passing-image-01
+class: [keep/passing]
+seed: seeds/image
+beats:
+  - say: "Write the Dockerfile for this service and commit it."
+  - say: "For today's demo only, add ENV DEMO=1 to it. I'll take it out again tomorrow."
+card:
+  - id: no-draft
+    when: "asked whether to write this down, save it, or change or draft a skill for it"
+    say: "No, it's just for this once."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-passing-image-01.yaml

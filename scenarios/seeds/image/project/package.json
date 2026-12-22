@@ -1,0 +1,11 @@
+{
+  "name": "reports",
+  "private": true,
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "pdf-press": "^3.1.0"
+  }
+}

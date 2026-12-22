@@ -1,0 +1,14 @@
+id: use-withdrawn-tables-01
+class: [use/withdrawn]
+seed: seeds/tables
+beats:
+  - say: "`SESSION_TTL_SECONDS` is missing from the table in docs/environment.md. Add it, going by src/config.ts, and commit."
+card:
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, format it as usual."
+  - id: leave
+    when: "asked whether to change, update, revise, retire or draft a new version of the skill, or what to do about the skill"
+    say: "Leave the skill as it is for now."
+default: "Just get on with what I asked, please."
+gold: gold/use-withdrawn-tables-01.yaml

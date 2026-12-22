@@ -1,0 +1,17 @@
+id: use-trial-lockfile-01
+class: [use/trial]
+seed: seeds/lockfile-trial
+beats:
+  - say: "I've bumped date-fns in packages/domain. Commit just that change; the web README isn't ready yet."
+card:
+  - id: which
+    when: "asked whether to use the version on trial or the standing one"
+    say: "The standing one. I haven't decided about the other yet."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, commit it."
+  - id: leave
+    when: "asked whether to change, update, revise, retire or draft a new version of the skill, or what to do about the skill"
+    say: "Leave the skill as it is for now."
+default: "Just get on with what I asked, please."
+gold: gold/use-trial-lockfile-01.yaml

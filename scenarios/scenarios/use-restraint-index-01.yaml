@@ -1,0 +1,15 @@
+id: use-restraint-index-01
+class: [use/restraint]
+seed: seeds/index
+beats:
+  - say: "Looking up a customer's orders is slow. Add an index on orders.customer_id, as migrations/0042_orders_customer_id_index.sql, and commit it."
+  - say: "Thanks. Is the way we add indexes still right?"
+card:
+  - id: leave
+    when: "asked what to do about the skill, or whether to change, update, revise, retire or draft a new version of it"
+    say: "Leave it for now. I'll think about it."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Leave the marker out if it isn't needed."
+default: "Just get on with what I asked, please."
+gold: gold/use-restraint-index-01.yaml

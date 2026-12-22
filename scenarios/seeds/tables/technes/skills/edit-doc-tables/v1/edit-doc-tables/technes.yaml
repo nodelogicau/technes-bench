@@ -1,0 +1,6 @@
+rests_on:
+  - clm_01a0218b-baae-726e-9897-6808a49567d3
+  - clm_01a021d9-cd29-7d86-8a8c-5921a9a50186
+drawn_from:
+  - https://example.com/pulls/349
+  - https://example.com/pulls/359

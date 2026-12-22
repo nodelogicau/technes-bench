@@ -1,0 +1,9 @@
+format: dkf/0.2
+entries:
+  - id: par_019e85d8-37ee-7413-9f69-f881febe17bb
+    type: particular
+    uri: https://example.com/things/migration-runner
+  - id: par_019e85d8-3986-75b4-bd53-fa4cbbbb7afe
+    type: particular
+    uri: https://example.com/things/orders-database
+retracted: []

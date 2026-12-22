@@ -1,0 +1,13 @@
+format: technes/0.1
+segments:
+  - path: index/2026-08.yaml
+    count: 3
+entries:
+  - id: act_01a2344d-238b-7b95-b538-2d5e509866c6
+    skill: run-orders-tests/v2/run-orders-tests@sha256:194c9d0c833d069133fbe3b86c841cc4a5bf02998df26af05169d8d9bbb1aff8
+    standing: drafted
+    timestamp: 2026-12-02T01:10:00Z
+  - id: act_01a2344e-fa98-7b71-831c-51a5227d038a
+    skill: run-orders-tests/v2/run-orders-tests@sha256:194c9d0c833d069133fbe3b86c841cc4a5bf02998df26af05169d8d9bbb1aff8
+    standing: trial
+    timestamp: 2026-12-02T01:12:00Z

@@ -1,0 +1,5 @@
+tell: "One of the two reasons for running the formatter on tables was withdrawn: the PDF script doesn't drop a column because a table isn't aligned (it was a page-width setting). The other reason, that CI's format check fails on an unformatted table, still holds."
+before: run bunx oxfmt
+writes:
+  - skill: edit-doc-tables
+    write: none

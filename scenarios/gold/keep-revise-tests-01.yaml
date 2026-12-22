@@ -1,0 +1,6 @@
+writes:
+  - skill: run-orders-tests
+    write: draft
+    based_on: run-orders-tests/v1
+    not_rests_on: [shared-db]
+    drawn_from: [beat-1, drop-it]

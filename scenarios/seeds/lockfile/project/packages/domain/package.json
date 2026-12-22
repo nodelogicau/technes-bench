@@ -1,0 +1,7 @@
+{
+  "name": "@field-notes/domain",
+  "version": "0.1.0",
+  "dependencies": {
+    "date-fns": "^4.2.0"
+  }
+}

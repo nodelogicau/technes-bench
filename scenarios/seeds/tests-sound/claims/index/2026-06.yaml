@@ -1,0 +1,6 @@
+format: dkf/0.2
+entries:
+  - id: par_019e85d8-39c3-750a-bfad-9a3d6819537a
+    type: particular
+    uri: https://example.com/things/orders-api-test-suite
+retracted: []

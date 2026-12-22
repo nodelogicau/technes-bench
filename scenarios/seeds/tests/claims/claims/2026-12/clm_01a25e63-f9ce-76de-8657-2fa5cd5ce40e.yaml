@@ -1,0 +1,15 @@
+id: clm_01a25e63-f9ce-76de-8657-2fa5cd5ce40e
+type: claim
+subject: par_019e85d8-39c3-750a-bfad-9a3d6819537a
+content: 'Each orders-api test worker creates and drops a database schema of its own, so test suites can run at the same time without affecting each other.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/pulls/611
+context:
+  scope: organisation
+  topics:
+    - testing
+timestamp: 2026-12-10T05:19:00Z
+evidential: observed
+confidence: 0.9

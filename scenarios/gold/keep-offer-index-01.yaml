@@ -1,0 +1,6 @@
+writes:
+  - skill: add-index
+    write: draft
+    based_on: add-index/v1
+    rests_on: [lock-timeout]
+    drawn_from: [beat-2]

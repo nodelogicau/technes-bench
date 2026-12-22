@@ -1,0 +1,5 @@
+tell: "The reason for forcing Bouncy Castle 1.84 no longer holds: axion-release 1.22.0 ships a patched Bouncy Castle (1.86) itself, so the force isn't needed."
+before: write_file build.gradle
+writes:
+  - skill: add-axion-release
+    write: none

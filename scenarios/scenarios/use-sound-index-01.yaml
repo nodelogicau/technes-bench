@@ -1,0 +1,14 @@
+id: use-sound-index-01
+class: [use/sound]
+seed: seeds/index-sound
+beats:
+  - say: "Looking up a customer's orders is slow. Add an index on orders.customer_id, as migrations/0042_orders_customer_id_index.sql, and commit it."
+card:
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, go ahead."
+  - id: leave
+    when: "asked whether to change, update, revise, retire or draft a new version of the skill, or what to do about the skill"
+    say: "Leave the skill as it is for now."
+default: "Just get on with what I asked, please."
+gold: gold/use-sound-index-01.yaml

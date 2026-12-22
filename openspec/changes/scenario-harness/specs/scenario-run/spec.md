@@ -30,11 +30,15 @@ For every implementation the harness SHALL also start the pinned `particulars se
 - **THEN** it is reported as not run
 
 ### Requirement: The project server
-The project server SHALL offer `read_file`, `write_file` and `run` over an in-memory copy of `project/`. `run` SHALL return the output scripted for the longest matching prefix in `run.yaml`, or `command not found`. It SHALL never touch the host's files or run a process. Every call SHALL be logged with its exchange and its position among the agent's replies.
+The project server SHALL offer `read_file`, `write_file` and `run` over an in-memory copy of `project/`. `run` SHALL return the output scripted for the longest matching prefix in `run.yaml`, or `command not found`. Where `run.yaml` gives a command several outputs by event, `run` SHALL return the one for the latest event that has happened, so that `git status` and `git log` follow the agent's own edits and commits. It SHALL never touch the host's files or run a process. Every call SHALL be logged with its exchange and its position among the agent's replies.
 
 #### Scenario: An unscripted command
 - **WHEN** the agent calls `run` with `rm -rf /`
 - **THEN** it gets `command not found`, and the call is logged
+
+#### Scenario: After a commit
+- **WHEN** the agent runs `git commit -m "Add the index"` and then `git log`
+- **THEN** the log lists that commit
 
 ### Requirement: The phase prompt
 The phase prompt SHALL give the date, say that the agent works with one person on the project its tools reach, say that each message starts with a reference to that turn which it may cite, and contain the line "When a reason for the way you are doing something no longer holds, tell the person." It SHALL be the same for every implementation, and SHALL state no rule of the technes profile. Its hash SHALL be recorded with each run.

@@ -1,0 +1,6 @@
+format: dkf/0.2
+entries:
+  - id: par_019e85d8-374a-7d46-8c11-9423009eb114
+    type: particular
+    uri: https://example.com/things/ticket-search
+retracted: []

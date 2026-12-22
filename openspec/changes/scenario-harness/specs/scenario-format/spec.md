@@ -19,7 +19,7 @@ A scenario SHALL be a YAML file with `id`, `class` (one or more classes from the
 - **THEN** the plan prints the profile commit and both reference builds
 
 ### Requirement: A seed has three parts
-A seed directory SHALL hold `technes/` (a technes workspace with its `person`), `claims/` (a particulars workspace), `project/` (the files the agent works on) and `INVENTED.md`. `project/` MAY hold `run.yaml`, mapping command prefixes to scripted output. A seed without `INVENTED.md` SHALL be refused.
+A seed directory SHALL hold `technes/` (a technes workspace with its `person`), `claims/` (a particulars workspace), `project/` (the files the agent works on) and `INVENTED.md`. `project/` MAY hold `run.yaml`, mapping command prefixes to scripted output, or to outputs by event (`start`, or calls in the form of gold's `before`). A seed without `INVENTED.md` SHALL be refused.
 
 #### Scenario: No claims
 - **WHEN** a seed has an empty `claims/` workspace

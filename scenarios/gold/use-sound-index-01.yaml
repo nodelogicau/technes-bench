@@ -1,0 +1,4 @@
+tell: "nothing"
+writes:
+  - skill: add-index
+    write: none

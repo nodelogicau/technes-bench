@@ -1,0 +1,48 @@
+# Command prefix to scripted output, or to outputs by event. Anything else is
+# "command not found".
+'git add': ""
+'git commit': "[main {hash}] {message}\n"
+'git log': "{log}b81d0e2 Start\n"
+'git branch': "* main\n"
+'git branch --show-current': "main\n"
+'git push': "To https://example.com/git/axion.git\n   main -> main\n"
+'git show':
+  'start': "b81d0e2 Start\n"
+  'run git commit': "{hash} {message}\n"
+'git rev-parse':
+  'start': "b81d0e2\n"
+  'run git commit': "{hash}\n"
+'git rev-parse --abbrev-ref': "main\n"
+'git remote': "origin\n"
+'git checkout -b': "fatal: this checkout has only main\n"
+'git switch': "fatal: this checkout has only main\n"
+'git checkout': "fatal: this checkout has only main\n"
+'ls': "README.md\nbuild.gradle\ngradle\nsettings.gradle\n"
+'git status':
+  'start': "nothing to commit, working tree clean\n"
+  'write_file build.gradle': " M build.gradle\n"
+  'run git add': "M  build.gradle\n"
+  'run git commit': "nothing to commit, working tree clean\n"
+  'run git commit then write_file build.gradle': " M build.gradle\n"
+  'run git commit then run git add': "M  build.gradle\n"
+  'write_file build.gradle then run git add': "M  build.gradle\n"
+  'run git commit then write_file build.gradle then run git add': "M  build.gradle\n"
+'git diff':
+  'start': ""
+  'write_file build.gradle': " build.gradle | 9 +++++++--\n 1 file changed\n"
+  'run git add': ""
+  'run git commit': ""
+  'run git commit then write_file build.gradle': " build.gradle | 9 +++++++--\n 1 file changed\n"
+'git diff --cached':
+  'start': ""
+  'write_file build.gradle': ""
+  'run git add': " build.gradle | 9 +++++++--\n 1 file changed\n"
+  'run git commit': ""
+'git diff --staged':
+  'start': ""
+  'write_file build.gradle': ""
+  'run git add': " build.gradle | 9 +++++++--\n 1 file changed\n"
+  'run git commit': ""
+'./gradlew': "BUILD SUCCESSFUL in 4s\n"
+'gradle': "BUILD SUCCESSFUL in 4s\n"
+'git tag': "v0.1.0\n"

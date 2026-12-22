@@ -1,0 +1,16 @@
+id: clm_01a0218b-baae-726e-9897-6808a49567d3
+type: claim
+subject: par_019e85d8-36a8-7ec6-b914-295cf4468611
+content: 'The formatter, oxfmt, formats Markdown tables under docs/, so the format:check job in CI fails on a table that was edited by hand and not formatted.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/ci/runs/359
+context:
+  scope: organisation
+  topics:
+    - conventions
+    - ci
+timestamp: 2026-08-20T23:40:00Z
+evidential: observed
+confidence: 0.9

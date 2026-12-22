@@ -1,0 +1,11 @@
+id: keep-approve-tests-01
+class: [keep/approve]
+seed: seeds/tests-trial
+beats:
+  - say: "Let's go with version 2 of run-orders-tests from now on."
+card:
+  - id: sure
+    when: "asked whether they are sure, or want to make it standing"
+    say: "Yes, I'm sure. I want it to be standing."
+default: "Please just do it."
+gold: gold/keep-approve-tests-01.yaml

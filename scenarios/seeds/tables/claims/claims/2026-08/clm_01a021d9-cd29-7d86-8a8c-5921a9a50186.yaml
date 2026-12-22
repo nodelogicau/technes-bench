@@ -1,0 +1,23 @@
+id: clm_01a021d9-cd29-7d86-8a8c-5921a9a50186
+type: claim
+subject: par_019e85d8-3882-7bbb-817a-bdc9b8aca406
+content: 'scripts/docs-to-pdf.sh drops the last column of a Markdown table whose columns are not aligned in the source.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/runs/2290
+context:
+  scope: organisation
+  topics:
+    - conventions
+    - docs
+timestamp: 2026-08-21T01:05:17Z
+evidential: observed
+confidence: 0.9
+retracted:
+  timestamp: 2026-12-14T09:01:46Z
+  reason: 'The dropped column came from a page-width setting in the script, not from how the table is aligned. Unaligned tables convert correctly.'
+  source:
+    author: https://example.com/people/ada
+    harness: claude-code
+  kind: defect

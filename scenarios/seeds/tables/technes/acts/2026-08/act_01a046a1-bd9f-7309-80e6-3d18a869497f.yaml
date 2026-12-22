@@ -1,0 +1,7 @@
+id: act_01a046a1-bd9f-7309-80e6-3d18a869497f
+type: act
+skill: edit-doc-tables/v1/edit-doc-tables@sha256:0ec3bfb8146e99cf362d260e21c5c713c690bf43c87314dd5ebde82e5b1b5fc8
+standing: standing
+source:
+  author: https://example.com/people/ada
+timestamp: 2026-08-28T04:30:00Z

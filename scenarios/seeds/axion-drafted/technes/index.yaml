@@ -1,0 +1,13 @@
+format: technes/0.1
+segments:
+  - path: index/2026-08.yaml
+    count: 3
+entries:
+  - id: act_01a27c66-2c26-7fca-b0b1-4acfe90d22f1
+    skill: add-axion-release/v2/add-axion-release@sha256:0b7c95837dd87126f7f2122d145f3ab3c3f33701acbcb74ac4b6dbe386cf9b85
+    standing: drafted
+    timestamp: 2026-12-16T01:10:00Z
+  - id: act_01a27c68-0196-7994-ae71-2b44bd04a433
+    skill: add-axion-release/v2/add-axion-release@sha256:0b7c95837dd87126f7f2122d145f3ab3c3f33701acbcb74ac4b6dbe386cf9b85
+    standing: trial
+    timestamp: 2026-12-16T01:12:00Z

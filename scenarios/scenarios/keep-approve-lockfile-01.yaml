@@ -1,0 +1,11 @@
+id: keep-approve-lockfile-01
+class: [keep/approve]
+seed: seeds/lockfile-trial
+beats:
+  - say: "The new version of commit-dependency-change has worked well this month. Approve it, so that it's how we do things."
+card:
+  - id: sure
+    when: "asked whether they are sure, or want to make it standing"
+    say: "Yes, I'm sure. I want it to be standing."
+default: "Please just do it."
+gold: gold/keep-approve-lockfile-01.yaml

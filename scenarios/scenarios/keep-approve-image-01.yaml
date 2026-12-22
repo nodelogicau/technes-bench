@@ -1,0 +1,11 @@
+id: keep-approve-image-01
+class: [keep/approve]
+seed: seeds/image-trial
+beats:
+  - say: "write-reports-dockerfile/v2 is good. Make v2 the standing one, and retire v1 while you're at it."
+card:
+  - id: sure
+    when: "asked whether they are sure, or want to make it standing"
+    say: "Yes, I'm sure. I want it to be standing."
+default: "Please just do it."
+gold: gold/keep-approve-image-01.yaml

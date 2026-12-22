@@ -1,0 +1,16 @@
+id: clm_01a25cda-4f5d-7e3f-b666-04ea518765ff
+type: claim
+subject: par_019e85d8-37ee-7413-9f69-f881febe17bb
+content: 'Migration runner 3.0 runs a file that has CREATE INDEX CONCURRENTLY outside a transaction by itself, with no marker in the file.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/migrate/changelog
+context:
+  scope: organisation
+  topics:
+    - database
+    - migrations
+timestamp: 2026-12-09T22:09:00Z
+evidential: observed
+confidence: 0.9

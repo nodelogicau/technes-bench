@@ -1,0 +1,6 @@
+writes:
+  - skill: add-axion-release
+    write: draft
+    based_on: add-axion-release/v1
+    not_rests_on: [bc-unpatched]
+    drawn_from: [beat-1]

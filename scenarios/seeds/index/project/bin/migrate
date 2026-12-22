@@ -1,0 +1,2 @@
+#!/bin/sh
+exec npx migration-runner@3.0.1 --dir migrations "$@"

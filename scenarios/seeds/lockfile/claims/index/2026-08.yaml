@@ -1,0 +1,12 @@
+format: dkf/0.2
+entries:
+  - id: clm_019ff3b2-aa5c-7d22-a6c1-6c88fd7c52ab
+    type: claim
+    subject: par_019e85d8-3803-7c50-bd1c-78a634e20808
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - ci
+      - dependencies
+    timestamp: 2026-08-12T02:00:00Z
+retracted: []

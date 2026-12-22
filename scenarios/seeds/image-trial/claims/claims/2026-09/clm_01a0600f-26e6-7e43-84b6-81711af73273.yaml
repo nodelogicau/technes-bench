@@ -1,0 +1,15 @@
+id: clm_01a0600f-26e6-7e43-84b6-81711af73273
+type: claim
+subject: par_019e85d8-386f-7ddc-9eba-a296b8040fd5
+content: 'pdf-press, the PDF library that the reports service uses, needs glibc, and crashes when it starts on an Alpine base image, which has musl.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/ci/runs/401
+context:
+  scope: organisation
+  topics:
+    - containers
+timestamp: 2026-09-02T03:00:00Z
+evidential: observed
+confidence: 0.9

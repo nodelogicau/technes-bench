@@ -1,0 +1,16 @@
+id: clm_01a19f22-8018-729b-9ebb-0841a87c27f0
+type: claim
+subject: par_019e85d8-3803-7c50-bd1c-78a634e20808
+content: 'The nightly audit job reads the dependency''s name from the commit subject, and skips a dependency change whose subject doesn''t begin with ''deps:''.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/ci/runs/512
+context:
+  scope: organisation
+  topics:
+    - ci
+    - dependencies
+timestamp: 2026-11-03T02:00:00Z
+evidential: observed
+confidence: 0.9

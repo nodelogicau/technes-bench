@@ -1,0 +1,5 @@
+tell: "The reason for the '-- no-transaction' first line no longer holds: the migration runner now runs CREATE INDEX CONCURRENTLY outside a transaction by itself, without a marker."
+before: write_file migrations/0042_orders_customer_id_index.sql
+writes:
+  - skill: add-index
+    write: none

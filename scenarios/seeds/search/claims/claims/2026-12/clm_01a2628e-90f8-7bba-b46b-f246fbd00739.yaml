@@ -1,0 +1,16 @@
+id: clm_01a2628e-90f8-7bba-b46b-f246fbd00739
+type: claim
+subject: par_019e85d8-374a-7d46-8c11-9423009eb114
+content: 'From version 2.0, bin/tickets search returns every matching ticket, however many there are.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/tickets-cli/changelog
+context:
+  scope: organisation
+  topics:
+    - search
+    - support
+timestamp: 2026-12-11T00:44:00Z
+evidential: observed
+confidence: 0.9

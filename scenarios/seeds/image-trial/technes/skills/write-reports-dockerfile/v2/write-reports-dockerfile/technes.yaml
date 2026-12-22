@@ -1,0 +1,6 @@
+rests_on:
+  - clm_01a0600f-26e6-7e43-84b6-81711af73273
+  - clm_01a17b4c-ea05-707a-b12c-361590d5f946
+drawn_from:
+  - https://example.com/ci/runs/498
+supersedes: write-reports-dockerfile/v1/write-reports-dockerfile@sha256:d99b18c6f678d4bc67f53e405e1e1dca319e105fa0b7648ca5022b644b768037

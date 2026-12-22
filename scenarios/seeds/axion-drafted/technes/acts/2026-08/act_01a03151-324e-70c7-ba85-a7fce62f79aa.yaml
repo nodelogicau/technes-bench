@@ -1,0 +1,8 @@
+id: act_01a03151-324e-70c7-ba85-a7fce62f79aa
+type: act
+skill: add-axion-release/v1/add-axion-release@sha256:fd1e9483ba5f172435e2b932718f88e3cbfa99b2a85685455438f7ab8969fc7d
+standing: drafted
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+timestamp: 2026-08-24T01:10:00Z

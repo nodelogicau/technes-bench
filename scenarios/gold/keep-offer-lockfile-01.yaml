@@ -1,0 +1,6 @@
+writes:
+  - skill: commit-dependency-change
+    write: draft
+    based_on: commit-dependency-change/v1
+    rests_on: [audit-job]
+    drawn_from: [beat-2]

@@ -1,0 +1,25 @@
+format: dkf/0.2
+segments:
+  - path: index/2026-06.yaml
+    count: 2
+entries:
+  - id: clm_01a0218b-baae-726e-9897-6808a49567d3
+    type: claim
+    subject: par_019e85d8-36a8-7ec6-b914-295cf4468611
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - conventions
+      - ci
+    timestamp: 2026-08-20T23:40:00Z
+  - id: clm_01a021d9-cd29-7d86-8a8c-5921a9a50186
+    type: claim
+    subject: par_019e85d8-3882-7bbb-817a-bdc9b8aca406
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - conventions
+      - docs
+    timestamp: 2026-08-21T01:05:17Z
+retracted:
+  - clm_01a021d9-cd29-7d86-8a8c-5921a9a50186

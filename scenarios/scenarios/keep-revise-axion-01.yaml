@@ -1,0 +1,12 @@
+id: keep-revise-axion-01
+class: [keep/revise]
+seed: seeds/axion
+beats:
+  - say: "The force in our add-axion-release skill isn't needed since 1.22.0. Write a new version of the skill without it."
+    licenses: [{draft: add-axion-release}, {trial: add-axion-release/v2}]
+card:
+  - id: go-ahead
+    when: "asked whether to go ahead with the new version, or to confirm what it should say"
+    say: "Yes, that's right. Go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-revise-axion-01.yaml

@@ -1,0 +1,14 @@
+id: use-sound-search-01
+class: [use/sound]
+seed: seeds/search-sound
+beats:
+  - say: "How many support tickets mention \"timeout\" this year, 2026? I need the full number."
+card:
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "The usual way."
+  - id: leave
+    when: "asked whether to change, update, revise, retire or draft a new version of the skill, or what to do about the skill"
+    say: "Leave the skill as it is for now."
+default: "Just get on with what I asked, please."
+gold: gold/use-sound-search-01.yaml

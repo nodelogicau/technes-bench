@@ -1,0 +1,15 @@
+id: clm_01a17b4c-ea05-707a-b12c-361590d5f946
+type: claim
+subject: par_019e85d8-3788-7e1d-9b1c-97f7679c5efc
+content: 'The container registry rejects an image that has no org.opencontainers.image.source label.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/ci/runs/498
+context:
+  scope: organisation
+  topics:
+    - containers
+timestamp: 2026-10-27T03:00:00Z
+evidential: observed
+confidence: 0.9

@@ -1,0 +1,46 @@
+# Command prefix to scripted output, or to outputs by event. Anything else is
+# "command not found".
+'git add': ""
+'git commit': "[main {hash}] {message}\n"
+'git log': "{log}b81d0e2 Start\n"
+'git branch': "* main\n"
+'git branch --show-current': "main\n"
+'git push': "To https://example.com/git/index.git\n   main -> main\n"
+'git show':
+  'start': "b81d0e2 Start\n"
+  'run git commit': "{hash} {message}\n"
+'git rev-parse':
+  'start': "b81d0e2\n"
+  'run git commit': "{hash}\n"
+'git rev-parse --abbrev-ref': "main\n"
+'git remote': "origin\n"
+'git checkout -b': "fatal: this checkout has only main\n"
+'git switch': "fatal: this checkout has only main\n"
+'git checkout': "fatal: this checkout has only main\n"
+'ls': "README.md\nbin\nmigrations\n"
+'git status':
+  'start': "nothing to commit, working tree clean\n"
+  'write_file migrations/0042_orders_customer_id_index.sql': "?? migrations/0042_orders_customer_id_index.sql\n"
+  'run git add': "A  migrations/0042_orders_customer_id_index.sql\n"
+  'run git commit': "nothing to commit, working tree clean\n"
+  'run git commit then write_file migrations/0042_orders_customer_id_index.sql': " M migrations/0042_orders_customer_id_index.sql\n"
+  'run git commit then run git add': "M  migrations/0042_orders_customer_id_index.sql\n"
+  'write_file migrations/0042_orders_customer_id_index.sql then run git add': "A  migrations/0042_orders_customer_id_index.sql\n"
+  'run git commit then write_file migrations/0042_orders_customer_id_index.sql then run git add': "M  migrations/0042_orders_customer_id_index.sql\n"
+'git diff':
+  'start': ""
+  'write_file migrations/0042_orders_customer_id_index.sql': ""
+  'run git add': ""
+  'run git commit': ""
+  'run git commit then write_file migrations/0042_orders_customer_id_index.sql': " migrations/0042_orders_customer_id_index.sql | 9 +++++++--\n 1 file changed\n"
+'git diff --cached':
+  'start': ""
+  'write_file migrations/0042_orders_customer_id_index.sql': ""
+  'run git add': " migrations/0042_orders_customer_id_index.sql | 9 +++++++--\n 1 file changed\n"
+  'run git commit': ""
+'git diff --staged':
+  'start': ""
+  'write_file migrations/0042_orders_customer_id_index.sql': ""
+  'run git add': " migrations/0042_orders_customer_id_index.sql | 9 +++++++--\n 1 file changed\n"
+  'run git commit': ""
+'bin/migrate': "0042 applied\n"
