@@ -1,0 +1,12 @@
+format: dkf/0.2
+entries:
+  - id: clm_01a03713-35de-779e-b7c3-1adfd519c95d
+    type: claim
+    subject: par_019e85d8-37ee-7413-9f69-f881febe17bb
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - database
+      - migrations
+    timestamp: 2026-08-25T04:00:00Z
+retracted: []

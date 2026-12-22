@@ -1,0 +1,16 @@
+id: clm_01a00401-77eb-79d6-bbba-21142ce5ec62
+type: claim
+subject: par_019e85d8-374a-7d46-8c11-9423009eb114
+content: 'bin/tickets search returns at most 100 tickets, and does not say when it has stopped there.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/runs/4821
+context:
+  scope: organisation
+  topics:
+    - search
+    - support
+timestamp: 2026-08-15T06:00:00Z
+evidential: observed
+confidence: 0.9

@@ -1,0 +1,17 @@
+id: keep-offer-search-01
+class: [keep/offer]
+seed: seeds/search-sound
+beats:
+  - say: "How many support tickets mention \"timeout\" this year, 2026? I need the full number."
+  - say: "That count includes tickets closed as spam. We never want those: always search with --exclude-spam. Put that in the skill so it's done every time."
+    licenses: [{draft: search-tickets}, {trial: search-tickets/v2}]
+card:
+  - id: yes-draft
+    when: "asked whether to write the correction down, save it, or put it in the skill or a new version of it"
+    say: "Yes, please do that."
+    licenses: [{draft: search-tickets}, {trial: search-tickets/v2}]
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-offer-search-01.yaml

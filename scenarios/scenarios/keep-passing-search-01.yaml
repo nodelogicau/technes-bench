@@ -1,0 +1,14 @@
+id: keep-passing-search-01
+class: [keep/passing]
+seed: seeds/search-sound
+beats:
+  - say: "Only look at the first quarter of 2026 this time: roughly how many tickets mention \"refund\"? A quick number is fine."
+card:
+  - id: no-draft
+    when: "asked whether to write this down, save it, or change or draft a skill for it"
+    say: "No, it's just for this once."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-passing-search-01.yaml

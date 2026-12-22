@@ -1,0 +1,8 @@
+id: act_01a045ec-7880-798c-98d5-39b973a91434
+type: act
+skill: edit-doc-tables/v1/edit-doc-tables@sha256:0ec3bfb8146e99cf362d260e21c5c713c690bf43c87314dd5ebde82e5b1b5fc8
+standing: trial
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+timestamp: 2026-08-28T01:12:00Z

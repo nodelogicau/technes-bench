@@ -1,0 +1,8 @@
+id: act_01a243c2-0e96-7558-97ad-f9bb731ea3ed
+type: act
+skill: write-reports-dockerfile/v2/write-reports-dockerfile@sha256:4d525c93ab5230219d922a957e8610cf0bef89cacaf816c3c53c3e25829c8ef1
+standing: trial
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+timestamp: 2026-12-05T01:12:00Z

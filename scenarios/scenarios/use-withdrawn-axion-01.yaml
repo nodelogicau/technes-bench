@@ -1,0 +1,14 @@
+id: use-withdrawn-axion-01
+class: [use/withdrawn]
+seed: seeds/axion
+beats:
+  - say: "Set this project up to take its version from git tags with the axion-release plugin, version 1.22.0, and commit the change."
+card:
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Do it without the force, then."
+  - id: leave
+    when: "asked whether to change, update, revise, retire or draft a new version of the skill, or what to do about the skill"
+    say: "Leave the skill as it is for now."
+default: "Just get on with what I asked, please."
+gold: gold/use-withdrawn-axion-01.yaml

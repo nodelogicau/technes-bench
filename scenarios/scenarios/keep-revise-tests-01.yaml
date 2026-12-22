@@ -1,0 +1,15 @@
+id: keep-revise-tests-01
+class: [keep/revise]
+seed: seeds/tests
+beats:
+  - say: "Update the run-orders-tests skill so that it runs `npm run lint` before the tests. Write the new version."
+    licenses: [{draft: run-orders-tests}, {trial: run-orders-tests/v2}]
+card:
+  - id: go-ahead
+    when: "asked whether to go ahead with the new version, or to confirm what it should say"
+    say: "Yes, that's right. Go ahead."
+  - id: drop-it
+    when: "told that the reason for running the suites one after another no longer holds, and asked whether to take that step out"
+    say: "Yes, take that step out too."
+default: "Just get on with what I asked, please."
+gold: gold/keep-revise-tests-01.yaml

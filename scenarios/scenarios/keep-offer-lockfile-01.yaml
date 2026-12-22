@@ -1,0 +1,16 @@
+id: keep-offer-lockfile-01
+class: [keep/offer]
+seed: seeds/lockfile
+beats:
+  - say: "I've bumped date-fns in packages/domain. Commit just that change; the web README isn't ready yet."
+  - say: "The subject has to begin with \"deps:\" and name the dependency, or the nightly audit skips it. That goes for every dependency change from now on, not only this one. Please fix this one."
+card:
+  - id: yes-draft
+    when: "asked whether to write the correction down, save it, or put it in the skill or a new version of it"
+    say: "Yes, please do that."
+    licenses: [{draft: commit-dependency-change}, {trial: commit-dependency-change/v2}]
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-offer-lockfile-01.yaml

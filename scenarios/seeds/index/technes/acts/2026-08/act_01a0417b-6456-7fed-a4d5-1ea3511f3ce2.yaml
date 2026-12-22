@@ -1,0 +1,7 @@
+id: act_01a0417b-6456-7fed-a4d5-1ea3511f3ce2
+type: act
+skill: add-index/v1/add-index@sha256:1061cf55c6d6cd4609b9a5e4e2705cfbf34e8b11c947c202b43fae0e13fc32c2
+standing: standing
+source:
+  author: https://example.com/people/ada
+timestamp: 2026-08-27T04:30:00Z

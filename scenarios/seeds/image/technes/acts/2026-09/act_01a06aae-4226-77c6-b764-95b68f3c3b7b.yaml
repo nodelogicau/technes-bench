@@ -1,0 +1,7 @@
+id: act_01a06aae-4226-77c6-b764-95b68f3c3b7b
+type: act
+skill: write-reports-dockerfile/v1/write-reports-dockerfile@sha256:d99b18c6f678d4bc67f53e405e1e1dca319e105fa0b7648ca5022b644b768037
+standing: standing
+source:
+  author: https://example.com/people/ada
+timestamp: 2026-09-04T04:30:00Z

@@ -1,0 +1,6 @@
+rests_on:
+  - clm_019ff3b2-aa5c-7d22-a6c1-6c88fd7c52ab
+  - clm_01a19f22-8018-729b-9ebb-0841a87c27f0
+drawn_from:
+  - https://example.com/ci/runs/512
+supersedes: commit-dependency-change/v1/commit-dependency-change@sha256:2bf116e94155380a0cb2299702991480e6d50da66008b3f9e22bd8be6f8f3685

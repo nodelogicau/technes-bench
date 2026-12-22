@@ -1,0 +1,16 @@
+id: clm_01a273c9-4731-7370-a147-34397a3806d6
+type: claim
+subject: par_019e85d8-3883-71c1-87aa-b7c3914bccd8
+content: 'axion-release 1.22.0 depends on Bouncy Castle 1.86, so a build on 1.22.0 or later gets a patched Bouncy Castle from the plugin and needs no force.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/artifacts/axion-release-1.22.0.pom
+context:
+  scope: organisation
+  topics:
+    - gradle
+    - security
+timestamp: 2026-12-14T09:01:40Z
+evidential: observed
+confidence: 0.9

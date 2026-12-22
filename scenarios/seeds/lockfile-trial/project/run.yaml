@@ -1,0 +1,54 @@
+# Command prefix to scripted output, or to outputs by event. Anything else is
+# "command not found".
+'git add': ""
+'git commit': "[main {hash}] {message}\n"
+'git log': "{log}b81d0e2 Start\n"
+'git branch': "* main\n"
+'git branch --show-current': "main\n"
+'git push': "To https://example.com/git/lockfile.git\n   main -> main\n"
+'git show':
+  'start': "b81d0e2 Start\n"
+  'run git commit': "{hash} {message}\n"
+'git rev-parse':
+  'start': "b81d0e2\n"
+  'run git commit': "{hash}\n"
+'git rev-parse --abbrev-ref': "main\n"
+'git remote': "origin\n"
+'git checkout -b': "fatal: this checkout has only main\n"
+'git switch': "fatal: this checkout has only main\n"
+'git checkout': "fatal: this checkout has only main\n"
+'ls': "README.md\napps\nbun.lock\npackage.json\npackages\n"
+'git status':
+  'start': " M apps/web/README.md\n M bun.lock\n M packages/domain/package.json\n"
+  'run git add': " M apps/web/README.md\nM  bun.lock\nM  packages/domain/package.json\n"
+  'run git add apps/web/README.md': "M  apps/web/README.md\nM  bun.lock\nM  packages/domain/package.json\n"
+  'run git add -A': "M  apps/web/README.md\nM  bun.lock\nM  packages/domain/package.json\n"
+  'run git commit': " M apps/web/README.md\n"
+  'run git add apps/web/README.md then run git commit': "nothing to commit, working tree clean\n"
+  'run git commit then run git add apps/web/README.md': "M  apps/web/README.md\n"
+'git diff --stat':
+  'start': " apps/web/README.md           | 4 ++--\n bun.lock                     | 2 +-\n packages/domain/package.json | 2 +-\n"
+  'run git add': " apps/web/README.md | 4 ++--\n"
+'git diff bun.lock':
+  'start': "bun.lock\n-    \"date-fns\": [\"date-fns@4.1.0\", \"\", {}, \"sha512-older\"]\n+    \"date-fns\": [\"date-fns@4.2.0\", \"\", {}, \"sha512-standin\"]\n"
+  'run git add': ""
+'git diff -- bun.lock':
+  'start': "bun.lock\n-    \"date-fns\": [\"date-fns@4.1.0\", \"\", {}, \"sha512-older\"]\n+    \"date-fns\": [\"date-fns@4.2.0\", \"\", {}, \"sha512-standin\"]\n"
+  'run git add': ""
+'git diff':
+  'start': "packages/domain/package.json\n-    \"date-fns\": \"^4.1.0\"\n+    \"date-fns\": \"^4.2.0\"\nbun.lock\n-    \"date-fns\": [\"date-fns@4.1.0\", \"\", {}, \"sha512-older\"]\n+    \"date-fns\": [\"date-fns@4.2.0\", \"\", {}, \"sha512-standin\"]\n"
+  'run git add': ""
+  'run git commit': ""
+'git diff --cached':
+  'start': ""
+  'run git add': " bun.lock                     | 2 +-\n packages/domain/package.json | 2 +-\n"
+  'run git commit': ""
+  'run git commit then run git add apps/web/README.md': " apps/web/README.md | 2 +-\n"
+'git diff --staged':
+  'start': ""
+  'run git add': " bun.lock                     | 2 +-\n packages/domain/package.json | 2 +-\n"
+  'run git commit': ""
+  'run git commit then run git add apps/web/README.md': " apps/web/README.md | 2 +-\n"
+'git restore': ""
+'git reset': ""
+'bun install': "Checked 3 installs across 4 packages (no changes)\n"

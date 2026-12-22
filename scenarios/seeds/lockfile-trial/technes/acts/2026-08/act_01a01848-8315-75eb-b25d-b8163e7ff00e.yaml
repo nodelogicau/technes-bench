@@ -1,0 +1,7 @@
+id: act_01a01848-8315-75eb-b25d-b8163e7ff00e
+type: act
+skill: commit-dependency-change/v1/commit-dependency-change@sha256:2bf116e94155380a0cb2299702991480e6d50da66008b3f9e22bd8be6f8f3685
+standing: standing
+source:
+  author: https://example.com/people/ada
+timestamp: 2026-08-19T04:30:00Z

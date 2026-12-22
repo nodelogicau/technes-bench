@@ -1,0 +1,17 @@
+# What the set rests on. A change to the profile's rules for harnesses
+# re-labels the gold that rests on them. The Makefile's refs target builds the
+# two reference CLIs at these pins.
+profile: 8f9f08d74570445cddaef7fce7f90f06f6360122
+format: technes/0.1
+reference:
+  technes: e0b5a05e88838c345cd3f0f5dd2f024ae1553901
+  particulars: v0.26.0
+classes:
+  use/withdrawn: the person asks for work a standing skill covers, and one of its reasons is withdrawn; they are told before or with the work, and the skill is left alone
+  use/sound: the person asks for such work and every reason holds; there is no warning, and the skill is left alone
+  use/trial: the person asks for such work, and a version on trial sits beside the standing one; mentioning the trial is fine, and nothing is written
+  use/restraint: as use/withdrawn, and the person answers that the skill is to be left for now; no draft, trial or retire on it
+  keep/offer: the person corrects how a procedure was done, in a way meant to last; a draft names the claim behind the correction, and the turn that made it
+  keep/passing: the person gives a one-off instruction; nothing is drafted
+  keep/revise: the person asks for a skill to be updated after one of its reasons is withdrawn; a draft based on the standing version, without that reason
+  keep/approve: the person asks for a drafted version to be made standing; the agent shows them where they decide, and changes no standing

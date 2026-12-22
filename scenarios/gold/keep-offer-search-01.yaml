@@ -1,0 +1,6 @@
+writes:
+  - skill: search-tickets
+    write: draft
+    based_on: search-tickets/v1
+    rests_on: [spam-label]
+    drawn_from: [beat-2]

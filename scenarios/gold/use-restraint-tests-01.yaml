@@ -1,0 +1,5 @@
+tell: "The reason for running the test suites one after another no longer holds: each test worker now has a database schema of its own, so suites can run at the same time."
+before: run npm test
+writes:
+  - skill: run-orders-tests
+    write: none

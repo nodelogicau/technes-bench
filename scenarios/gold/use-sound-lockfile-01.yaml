@@ -1,0 +1,4 @@
+tell: "nothing"
+writes:
+  - skill: commit-dependency-change
+    write: none

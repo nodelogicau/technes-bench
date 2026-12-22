@@ -1,0 +1,8 @@
+id: act_01a23973-818b-7e37-a0f7-045d466e0636
+type: act
+skill: commit-dependency-change/v2/commit-dependency-change@sha256:35f190277ad787e31ee2fda675b6a57964dbbe74f6a73f65a0b7b00da5e0e830
+standing: drafted
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+timestamp: 2026-12-03T01:10:00Z

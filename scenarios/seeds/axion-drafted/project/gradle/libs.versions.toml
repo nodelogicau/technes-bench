@@ -1,0 +1,5 @@
+[versions]
+ical4j = "4.2.4"
+
+[libraries]
+ical4j = { module = "org.mnode.ical4j:ical4j", version.ref = "ical4j" }

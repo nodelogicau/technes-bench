@@ -1,0 +1,9 @@
+format: dkf/0.2
+entries:
+  - id: par_019e85d8-3788-7e1d-9b1c-97f7679c5efc
+    type: particular
+    uri: https://example.com/things/container-registry
+  - id: par_019e85d8-386f-7ddc-9eba-a296b8040fd5
+    type: particular
+    uri: https://example.com/things/reports-image
+retracted: []

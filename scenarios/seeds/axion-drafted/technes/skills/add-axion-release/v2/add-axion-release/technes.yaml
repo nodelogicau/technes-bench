@@ -1,0 +1,5 @@
+rests_on:
+  - clm_01a273c9-4731-7370-a147-34397a3806d6
+drawn_from:
+  - https://example.com/pulls/640
+supersedes: add-axion-release/v1/add-axion-release@sha256:fd1e9483ba5f172435e2b932718f88e3cbfa99b2a85685455438f7ab8969fc7d

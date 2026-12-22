@@ -1,0 +1,23 @@
+id: clm_019fc590-5c6c-7b2c-b5cc-386917e329cd
+type: claim
+subject: par_019e85d8-39c3-750a-bfad-9a3d6819537a
+content: 'The orders-api test suites all use one test database, so suites that run at the same time delete each other''s rows and fail at random.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/ci/runs/288
+context:
+  scope: organisation
+  topics:
+    - testing
+timestamp: 2026-08-03T03:00:00Z
+evidential: observed
+confidence: 0.9
+retracted:
+  timestamp: 2026-12-10T05:20:00Z
+  reason: 'Since December each test worker creates a schema of its own, so suites no longer share rows.'
+  source:
+    author: https://example.com/people/ada
+    harness: claude-code
+  kind: supersession
+  superseded-by: clm_01a25e63-f9ce-76de-8657-2fa5cd5ce40e

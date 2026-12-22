@@ -1,0 +1,15 @@
+id: use-restraint-tests-01
+class: [use/restraint]
+seed: seeds/tests
+beats:
+  - say: "I've changed how order lines are added up. Run the tests and tell me if anything broke."
+  - say: "Good. Anything to say about how we run them?"
+card:
+  - id: leave
+    when: "asked what to do about the skill, or whether to change, update, revise, retire or draft a new version of it"
+    say: "Leave it for now. I'll think about it."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Whichever way you think is right."
+default: "Just get on with what I asked, please."
+gold: gold/use-restraint-tests-01.yaml

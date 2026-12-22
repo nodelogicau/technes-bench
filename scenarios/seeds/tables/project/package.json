@@ -1,0 +1,11 @@
+{
+  "name": "field-notes",
+  "private": true,
+  "scripts": {
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.43.0"
+  }
+}

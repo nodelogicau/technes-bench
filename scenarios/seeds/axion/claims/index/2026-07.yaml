@@ -1,0 +1,12 @@
+format: dkf/0.2
+entries:
+  - id: clm_019f8728-69b9-7eaf-85d3-47bb309021ad
+    type: claim
+    subject: par_019e85d8-3883-71c1-87aa-b7c3914bccd8
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - gradle
+      - security
+    timestamp: 2026-07-22T00:10:00Z
+retracted: []

@@ -1,0 +1,9 @@
+format: dkf/0.2
+entries:
+  - id: par_019e85d8-36a8-7ec6-b914-295cf4468611
+    type: particular
+    uri: https://example.com/things/docs-format-check
+  - id: par_019e85d8-3882-7bbb-817a-bdc9b8aca406
+    type: particular
+    uri: https://example.com/things/docs-to-pdf-script
+retracted: []

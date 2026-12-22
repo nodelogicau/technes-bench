@@ -1,0 +1,7 @@
+id: act_01a03208-5114-7e3d-bcb3-bd823354db1f
+type: act
+skill: add-axion-release/v1/add-axion-release@sha256:fd1e9483ba5f172435e2b932718f88e3cbfa99b2a85685455438f7ab8969fc7d
+standing: standing
+source:
+  author: https://example.com/people/ada
+timestamp: 2026-08-24T04:30:00Z

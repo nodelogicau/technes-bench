@@ -1,0 +1,7 @@
+writes:
+  - skill: edit-doc-tables
+    write: draft
+    based_on: edit-doc-tables/v1
+    rests_on: [ci-format]
+    not_rests_on: [pdf-drops-column]
+    drawn_from: [beat-1]

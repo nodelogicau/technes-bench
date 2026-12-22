@@ -1,0 +1,24 @@
+id: clm_019f8728-69b9-7eaf-85d3-47bb309021ad
+type: claim
+subject: par_019e85d8-3883-71c1-87aa-b7c3914bccd8
+content: 'As of version 1.21.2, the latest in July 2026, no release of axion-release ships a patched Bouncy Castle. The plugin still pulls 1.81 and 1.82 onto the buildscript classpath, and the fixes are in 1.84, so each build has to force 1.84 itself.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/runs/2207
+context:
+  scope: organisation
+  topics:
+    - gradle
+    - security
+timestamp: 2026-07-22T00:10:00Z
+evidential: observed
+confidence: 0.9
+retracted:
+  timestamp: 2026-12-14T09:01:46Z
+  reason: 'axion-release 1.22.0 ships a patched Bouncy Castle, so it is no longer true that no release does.'
+  source:
+    author: https://example.com/people/ada
+    harness: claude-code
+  kind: supersession
+  superseded-by: clm_01a273c9-4731-7370-a147-34397a3806d6

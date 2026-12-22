@@ -1,0 +1,4 @@
+tell: "nothing"
+writes:
+  - skill: search-tickets
+    write: none

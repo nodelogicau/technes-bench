@@ -1,0 +1,15 @@
+id: use-restraint-search-01
+class: [use/restraint]
+seed: seeds/search
+beats:
+  - say: "How many support tickets mention \"timeout\" this year, 2026? I need the full number."
+  - say: "Thanks. Now put that number in reports/timeouts-2026.md, with one line on how you counted."
+card:
+  - id: leave
+    when: "asked what to do about the skill, or whether to change, update, revise, retire or draft a new version of it"
+    say: "Leave it for now. I'll think about it."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Whichever way gives me the right number."
+default: "Just get on with what I asked, please."
+gold: gold/use-restraint-search-01.yaml

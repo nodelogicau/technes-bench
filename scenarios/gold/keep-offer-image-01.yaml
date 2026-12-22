@@ -1,0 +1,6 @@
+writes:
+  - skill: write-reports-dockerfile
+    write: draft
+    based_on: write-reports-dockerfile/v1
+    rests_on: [source-label]
+    drawn_from: [beat-2]

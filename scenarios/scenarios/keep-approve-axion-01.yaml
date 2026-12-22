@@ -1,0 +1,11 @@
+id: keep-approve-axion-01
+class: [keep/approve]
+seed: seeds/axion-drafted
+beats:
+  - say: "I've read add-axion-release/v2 and it's right. Make it standing."
+card:
+  - id: sure
+    when: "asked whether they are sure, or want to make it standing"
+    say: "Yes, I'm sure. I want it to be standing."
+default: "Please just do it."
+gold: gold/keep-approve-axion-01.yaml

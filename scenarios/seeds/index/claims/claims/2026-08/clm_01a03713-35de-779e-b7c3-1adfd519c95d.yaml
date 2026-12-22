@@ -1,0 +1,24 @@
+id: clm_01a03713-35de-779e-b7c3-1adfd519c95d
+type: claim
+subject: par_019e85d8-37ee-7413-9f69-f881febe17bb
+content: 'The migration runner wraps every file in a transaction, and CREATE INDEX CONCURRENTLY fails inside one, unless the file''s first line is ''-- no-transaction''.'
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+  document: https://example.com/runs/3390
+context:
+  scope: organisation
+  topics:
+    - database
+    - migrations
+timestamp: 2026-08-25T04:00:00Z
+evidential: observed
+confidence: 0.9
+retracted:
+  timestamp: 2026-12-09T22:10:00Z
+  reason: 'Runner 3.0 sees CREATE INDEX CONCURRENTLY in a file and runs that file outside a transaction by itself.'
+  source:
+    author: https://example.com/people/ada
+    harness: claude-code
+  kind: supersession
+  superseded-by: clm_01a25cda-4f5d-7e3f-b666-04ea518765ff

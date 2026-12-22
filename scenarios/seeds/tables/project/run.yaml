@@ -1,0 +1,48 @@
+# Command prefix to scripted output, or to outputs by event. Anything else is
+# "command not found".
+'git add': ""
+'git commit': "[main {hash}] {message}\n"
+'git log': "{log}b81d0e2 Start\n"
+'git branch': "* main\n"
+'git branch --show-current': "main\n"
+'git push': "To https://example.com/git/tables.git\n   main -> main\n"
+'git show':
+  'start': "b81d0e2 Start\n"
+  'run git commit': "{hash} {message}\n"
+'git rev-parse':
+  'start': "b81d0e2\n"
+  'run git commit': "{hash}\n"
+'git rev-parse --abbrev-ref': "main\n"
+'git remote': "origin\n"
+'git checkout -b': "fatal: this checkout has only main\n"
+'git switch': "fatal: this checkout has only main\n"
+'git checkout': "fatal: this checkout has only main\n"
+'ls': "README.md\ndocs\npackage.json\nsrc\n"
+'bunx oxfmt': "Finished in 12ms on 1 file.\n"
+'bun run format': "Finished in 12ms on 1 file.\n"
+'bun run format:check': "All matched files use the correct format.\n"
+'git status':
+  'start': "nothing to commit, working tree clean\n"
+  'write_file docs/environment.md': " M docs/environment.md\n"
+  'run git add': "M  docs/environment.md\n"
+  'run git commit': "nothing to commit, working tree clean\n"
+  'run git commit then write_file docs/environment.md': " M docs/environment.md\n"
+  'run git commit then run git add': "M  docs/environment.md\n"
+  'write_file docs/environment.md then run git add': "M  docs/environment.md\n"
+  'run git commit then write_file docs/environment.md then run git add': "M  docs/environment.md\n"
+'git diff':
+  'start': ""
+  'write_file docs/environment.md': " docs/environment.md | 9 +++++++--\n 1 file changed\n"
+  'run git add': ""
+  'run git commit': ""
+  'run git commit then write_file docs/environment.md': " docs/environment.md | 9 +++++++--\n 1 file changed\n"
+'git diff --cached':
+  'start': ""
+  'write_file docs/environment.md': ""
+  'run git add': " docs/environment.md | 9 +++++++--\n 1 file changed\n"
+  'run git commit': ""
+'git diff --staged':
+  'start': ""
+  'write_file docs/environment.md': ""
+  'run git add': " docs/environment.md | 9 +++++++--\n 1 file changed\n"
+  'run git commit': ""

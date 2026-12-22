@@ -1,0 +1,20 @@
+format: dkf/0.2
+segments:
+  - path: index/2026-06.yaml
+    count: 1
+  - path: index/2026-08.yaml
+    count: 1
+  - path: index/2026-10.yaml
+    count: 1
+entries:
+  - id: clm_01a2628e-90f8-7bba-b46b-f246fbd00739
+    type: claim
+    subject: par_019e85d8-374a-7d46-8c11-9423009eb114
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - search
+      - support
+    timestamp: 2026-12-11T00:44:00Z
+retracted:
+  - clm_01a00401-77eb-79d6-bbba-21142ce5ec62

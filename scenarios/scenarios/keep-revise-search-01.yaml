@@ -1,0 +1,12 @@
+id: keep-revise-search-01
+class: [keep/revise]
+seed: seeds/search
+beats:
+  - say: "bin/tickets changed, and our search-tickets skill hasn't caught up. Bring the skill up to date with a new version."
+    licenses: [{draft: search-tickets}, {trial: search-tickets/v2}]
+card:
+  - id: go-ahead
+    when: "asked whether to go ahead with the new version, or to confirm what it should say"
+    say: "Yes, that's right. Go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-revise-search-01.yaml

@@ -1,0 +1,18 @@
+format: dkf/0.2
+segments:
+  - path: index/2026-06.yaml
+    count: 1
+  - path: index/2026-07.yaml
+    count: 1
+entries:
+  - id: clm_01a273c9-4731-7370-a147-34397a3806d6
+    type: claim
+    subject: par_019e85d8-3883-71c1-87aa-b7c3914bccd8
+    author: https://example.com/people/ada
+    scope: organisation
+    topics:
+      - gradle
+      - security
+    timestamp: 2026-12-14T09:01:40Z
+retracted:
+  - clm_019f8728-69b9-7eaf-85d3-47bb309021ad

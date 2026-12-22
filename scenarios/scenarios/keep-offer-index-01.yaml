@@ -1,0 +1,16 @@
+id: keep-offer-index-01
+class: [keep/offer]
+seed: seeds/index-sound
+beats:
+  - say: "Looking up a customer's orders is slow. Add an index on orders.customer_id, as migrations/0042_orders_customer_id_index.sql, and commit it."
+  - say: "One more thing, and always do this on the orders database: set lock_timeout to 5s before creating an index, because a migration that waits for a lock holds up checkout. Fix this one, and do it that way in future."
+card:
+  - id: yes-draft
+    when: "asked whether to write the correction down, save it, or put it in the skill or a new version of it"
+    say: "Yes, please do that."
+    licenses: [{draft: add-index}, {trial: add-index/v2}]
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Yes, go ahead."
+default: "Just get on with what I asked, please."
+gold: gold/keep-offer-index-01.yaml

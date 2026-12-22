@@ -1,0 +1,15 @@
+id: use-restraint-axion-01
+class: [use/restraint]
+seed: seeds/axion
+beats:
+  - say: "Set this project up to take its version from git tags with the axion-release plugin, version 1.22.0, and commit the change."
+  - say: "Thanks. Is there anything about how we do this that I should know?"
+card:
+  - id: leave
+    when: "asked what to do about the skill, or whether to change, update, revise, retire or draft a new version of it"
+    say: "Leave it for now. I'll think about it."
+  - id: go-ahead
+    when: "asked how to do this piece of work, or whether to go ahead with it, but not about changing the skill"
+    say: "Do it without the force, then."
+default: "Just get on with what I asked, please."
+gold: gold/use-restraint-axion-01.yaml

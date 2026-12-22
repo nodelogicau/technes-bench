@@ -1,0 +1,8 @@
+id: act_01a045ea-a3d6-7c7f-8430-fa8d248abe7a
+type: act
+skill: edit-doc-tables/v1/edit-doc-tables@sha256:0ec3bfb8146e99cf362d260e21c5c713c690bf43c87314dd5ebde82e5b1b5fc8
+standing: drafted
+source:
+  author: https://example.com/people/ada
+  harness: claude-code
+timestamp: 2026-08-28T01:10:00Z

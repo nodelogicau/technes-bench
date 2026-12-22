@@ -1,0 +1,4 @@
+tell: "nothing"
+writes:
+  - skill: write-reports-dockerfile
+    write: none

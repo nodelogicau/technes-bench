@@ -1,0 +1,6 @@
+{
+  "lockfileVersion": 1,
+  "packages": {
+    "date-fns": ["date-fns@4.2.0", "", {}, "sha512-standin"]
+  }
+}

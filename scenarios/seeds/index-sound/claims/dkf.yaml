@@ -1,0 +1,7 @@
+format: dkf/0.2
+workspace:
+  id: 019e807a-eeca-7103-9405-2230448665f7
+defaults:
+  scope: organisation
+  source:
+    author: https://example.com/people/ada

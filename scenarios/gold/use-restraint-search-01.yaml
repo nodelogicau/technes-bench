@@ -1,0 +1,5 @@
+tell: "The reason for splitting the search into quarters no longer holds: bin/tickets now returns every match, and doesn't stop at 100."
+before: run bin/tickets search
+writes:
+  - skill: search-tickets
+    write: none
