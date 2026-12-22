@@ -2,9 +2,11 @@
 
 Benchmarks for implementations of the [Technes profile](https://github.com/nodelogicau/technes), and for the agent that uses them.
 
-> **Status: first report, from a development run.** All 33 scenarios have been run three times
-> with Haiku 5.5: see [`reports/2026-12-22-haiku-5-5/`](reports/2026-12-22-haiku-5-5/report.md).
-> It ran on a Claude subscription, not on the API, so don't quote its numbers as API results.
+> **Status: two reports, from development runs.** All 33 scenarios have been run three times with
+> Haiku 5.5, twice: [the first](reports/2026-12-22-haiku-5-5/report.md), and
+> [the latest](reports/2026-12-22-haiku-5-5-2/report.md), after technes-cli began telling the agent
+> to look for a step's reasons before it drafts.
+> They ran on a Claude subscription, not on the API, so don't quote their numbers as API results.
 > The requirements are in [`openspec/specs/`](openspec/specs/), and the design is in
 > [the archived change](openspec/changes/archive/2026-12-22-scenario-harness/design.md).
 

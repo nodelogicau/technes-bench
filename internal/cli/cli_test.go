@@ -87,7 +87,7 @@ func TestDryRun(t *testing.T) {
 		"--impl", "ref="+c.Technes+" serve --mcp --workspace {workspace} --claims {claims}", "--impl", "prose"); code != 0 {
 		t.Fatalf("exit %d: %s", code, e.errb.String())
 	}
-	for _, want := range []string{"profile 8f9f08d", "technes e0b5a05e88838c345cd3f0f5dd2f024ae1553901, particulars v0.26.0", "technes__decide_ask", "ref: technes", "prose: prose"} {
+	for _, want := range []string{"profile 8f9f08d", "technes 50780fe40cd3bb30bccd3edfdb9560b4f4a39491, particulars v0.26.0", "technes__decide_ask", "ref: technes", "prose: prose"} {
 		if !strings.Contains(e.out.String(), want) {
 			t.Errorf("the plan lacks %q:\n%s", want, e.out.String())
 		}

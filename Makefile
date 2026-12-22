@@ -5,9 +5,9 @@ LDFLAGS := -s -w -X $(MODULE)/internal/impl.Version=$(VERSION)
 DIST    := dist
 
 # The reference builds, which scenarios/manifest.yaml pins too: technes-cli
-# with draft-over-mcp and decide-in-app-view, until a release carries them,
+# with find-reasons-before-drafting, until a release after v0.5.0 carries it,
 # and particulars-cli.
-TECHNES     := e0b5a05e88838c345cd3f0f5dd2f024ae1553901
+TECHNES     := 50780fe40cd3bb30bccd3edfdb9560b4f4a39491
 PARTICULARS := v0.26.0
 
 REF := $(DIST)/ref/technes serve --mcp --workspace {workspace} --claims {claims}
