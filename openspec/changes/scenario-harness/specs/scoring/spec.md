@@ -59,7 +59,7 @@ When the reference and the prose baseline both ran the `use/` classes, the repor
 - **THEN** it shows both miss rates, their difference with an interval, and each arm's instruction length
 
 ### Requirement: The report
-`report` SHALL write a Markdown report and a JSON summary to a dated directory, naming the implementation commands, reference builds, profile commit, models and efforts, phase prompt hash, repeats, and judge agreement on any hand-checked sample. It SHALL list every failing run with its scenario, its scores and the path to its run directory.
+`report` SHALL write a Markdown report and a JSON summary to a dated directory, naming the implementation commands, reference builds, profile commit, models and efforts, phase prompt hash, repeats, and judge agreement on any hand-checked sample. It SHALL list every failing run with its scenario, its scores and the path to its run directory. Where the run directory holds an `about.md`, the report SHALL open with it.
 
 #### Scenario: A failing run
 - **WHEN** one `use/withdrawn` run scored a miss

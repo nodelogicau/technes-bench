@@ -16,6 +16,9 @@ func Markdown(r *Report) string {
 	p("# technes-bench: %s\n\n", r.Date.Format("2006-01-02"))
 	p("%d scenarios × %d repeats, with %s as the agent. Scores compare implementations within this report only.\n\n",
 		len(r.Scenarios), r.Repeats, model(r.Agent))
+	if r.About != "" {
+		p("## About this run\n\n%s\n\n## Reading it\n\n", r.About)
+	}
 	for _, n := range r.Notes {
 		p("- %s\n", n)
 	}

@@ -2,9 +2,10 @@
 
 Benchmarks for implementations of the [Technes profile](https://github.com/nodelogicau/technes), and for the agent that uses them.
 
-> **Status: harness ready, no report yet.** The harness and 33 scenarios are in place, and the
-> set passes both reference CLIs. The first full run has not been made, so there are no results
-> to quote. The requirements and the design are in
+> **Status: first report, from a development run.** All 33 scenarios have been run three times
+> with Haiku 5.5: see [`reports/2026-12-22-haiku-5-5/`](reports/2026-12-22-haiku-5-5/report.md).
+> It ran on a Claude subscription, not on the API, so don't quote its numbers as API results.
+> The requirements and the design are in
 > [`openspec/changes/scenario-harness/`](openspec/changes/scenario-harness/).
 
 Like [episodes-bench](https://github.com/nodelogicau/episodes-bench), this measures a system: an
@@ -84,6 +85,29 @@ The agent is Haiku 5.5 unless `--model` says otherwise. The reference CLIs are b
 commits that `scenarios/manifest.yaml` pins, and other builds are refused. A run directory under
 `results/` fixes its scenarios, models, prompts and settings. `score` and `report` read only it,
 and `score` refuses if a scenario has changed since.
+
+### On a Claude subscription
+
+[claude-bench-proxy](https://github.com/nodelogicau/claude-bench-proxy) answers the bench's model
+calls with a Claude plan instead of an API key. Start it as its README says, then give `run` its
+URL for all three roles. Set the efforts too: with this provider the bench has no default, and the
+proxy's is `low`.
+
+```sh
+U=http://127.0.0.1:8799/v1
+OPENAI_API_KEY=local dist/technes-bench run --repeats 3 --concurrency 5 --impl prose \
+  --impl ref='dist/ref/technes serve --mcp --workspace {workspace} --claims {claims}' \
+  --provider openai --base-url $U --model claude-haiku-5-5 --effort medium \
+  --classifier-provider openai --classifier-base-url $U --classifier-model claude-opus-5-6 --classifier-effort low \
+  --judge-provider openai --judge-base-url $U --judge-model claude-opus-5-6 --judge-effort low
+OPENAI_API_KEY=local dist/technes-bench score
+```
+
+The run records the judge, so `score` needs only the key. Don't compare these results with runs
+on the API; the proxy's README says how they differ. Say how a run was made in `about.md` in its
+directory, and the report will open with it.
+
+### Checking the judge
 
 To check the judge, grade some of its calls again by hand in `handcheck.yaml` in the run
 directory. The report then gives the agreement:

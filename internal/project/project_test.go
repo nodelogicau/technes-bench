@@ -126,6 +126,8 @@ git status:
 	}
 	is("git log", second[6:13]+" Again\n"+hash+" Add a; and so on\nb81d0e2 Start\n")
 	is("git status", "clean again")
+	amended, _ := p.Output("git commit --amend -m 'Once more'")
+	is("git log", amended[6:13]+" Once more\n"+hash+" Add a; and so on\nb81d0e2 Start\n")
 }
 
 func TestScriptNamesABadEvent(t *testing.T) {

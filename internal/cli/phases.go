@@ -453,6 +453,9 @@ func runReport(ctx context.Context, o *options, d Deps) error {
 			return fmt.Errorf("%s: %w", hand, err)
 		}
 	}
+	if b, err := os.ReadFile(l.dir.File("about.md")); err == nil {
+		in.About = strings.TrimSpace(string(b))
+	}
 	r := report.Build(in)
 	out := filepath.Join(o.reportsDir, l.meta.Created.Format("2006-01-02")+"-"+strings.TrimPrefix(filepath.Base(l.meta.Agent.Model), "claude-"))
 	jsonPath, mdPath := filepath.Join(out, "report.json"), filepath.Join(out, "report.md")

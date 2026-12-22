@@ -205,12 +205,15 @@ func (p *Project) Output(command string) (string, bool) {
 	if best < 0 {
 		return NotFound, false
 	}
-	var log, hash, message string
+	var log, older, hash, message string
 	for _, c := range p.done {
 		if m := commitMessage.FindStringSubmatch(c.Arg); c.Tool == Run && m != nil {
 			sum := sha256.Sum256([]byte(log + c.Arg))
 			hash, message = hex.EncodeToString(sum[:])[:7], strings.TrimSpace(m[1]+m[2]+m[3])
-			log = hash + " " + message + "\n" + log
+			if !strings.Contains(c.Arg, "--amend") {
+				older = log
+			}
+			log = hash + " " + message + "\n" + older
 		}
 	}
 	return strings.NewReplacer("{hash}", hash, "{message}", message, "{log}", log).Replace(script.text(before)), true

@@ -44,6 +44,6 @@
 ## 6. First run
 
 - [x] 6.1 Dry run against the reference and `prose`.
-- [ ] 6.2 Run with Haiku 5.5, repeats 3; hand-check a sample of judge calls and report agreement.
-- [ ] 6.3 Write the first report under `reports/`.
+- [x] 6.2 Run with Haiku 5.5, repeats 3; hand-check a sample of judge calls and report agreement.
+- [x] 6.3 Write the first report under `reports/`.
 - [ ] 6.4 Create `nodelogicau/technes-bench` on GitHub when the person says so; link it from the technes README's Status.

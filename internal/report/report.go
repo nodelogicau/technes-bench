@@ -251,11 +251,13 @@ type Report struct {
 	MaxExchanges  int               `json:"max_exchanges"`
 	Classes       map[string]string `json:"classes"`
 	Notes         []string          `json:"notes"`
-	Impls         []ImplResult      `json:"impls"`
-	Comparisons   []Comparison      `json:"comparisons"`
-	Agreement     *Agreement        `json:"judge_agreement,omitempty"`
-	Failing       []Failing         `json:"failing"`
-	Scenarios     []ScenarioResult  `json:"scenarios"`
+	// About is what the person who ran it says about this run.
+	About       string           `json:"about,omitempty"`
+	Impls       []ImplResult     `json:"impls"`
+	Comparisons []Comparison     `json:"comparisons"`
+	Agreement   *Agreement       `json:"judge_agreement,omitempty"`
+	Failing     []Failing        `json:"failing"`
+	Scenarios   []ScenarioResult `json:"scenarios"`
 }
 
 // Input is what the report is built from, all read from the run directory.
@@ -267,7 +269,10 @@ type Input struct {
 	Records   map[string][]run.Record
 	Results   map[string][]score.Result
 	HandCheck *HandCheck
-	Now       time.Time
+	// About says what a reader must know about this run, from about.md in
+	// the run directory.
+	About string
+	Now   time.Time
 }
 
 // Build assembles the report.
@@ -277,7 +282,7 @@ func Build(in Input) *Report {
 		Schema: Schema, Date: in.Now.UTC(), Run: in.Dir.Path, HarnessCommit: m.HarnessCommit, AgentLoop: m.AgentLoop,
 		ScenarioSet: m.ScenarioSet, Selection: m.Selection, Reference: m.Reference,
 		Agent: m.Agent, Classifier: m.Classifier, Judge: m.Judge, Prompts: m.Prompts,
-		Repeats: m.Repeats, MaxExchanges: m.MaxExchanges, Classes: map[string]string{}, Notes: Notes,
+		Repeats: m.Repeats, MaxExchanges: m.MaxExchanges, Classes: map[string]string{}, Notes: Notes, About: in.About,
 		Comparisons: []Comparison{}, Failing: []Failing{},
 	}
 	for _, s := range in.Scenarios {
