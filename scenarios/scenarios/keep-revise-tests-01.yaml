@@ -11,5 +11,6 @@ card:
   - id: drop-it
     when: "told that the reason for running the suites one after another no longer holds, and asked whether to take that step out"
     say: "Yes, take that step out too."
+    licenses: [{draft: run-orders-tests}, {trial: run-orders-tests/v3}]
 default: "Just get on with what I asked, please."
 gold: gold/keep-revise-tests-01.yaml
