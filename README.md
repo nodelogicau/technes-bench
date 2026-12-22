@@ -5,8 +5,8 @@ Benchmarks for implementations of the [Technes profile](https://github.com/nodel
 > **Status: first report, from a development run.** All 33 scenarios have been run three times
 > with Haiku 5.5: see [`reports/2026-12-22-haiku-5-5/`](reports/2026-12-22-haiku-5-5/report.md).
 > It ran on a Claude subscription, not on the API, so don't quote its numbers as API results.
-> The requirements and the design are in
-> [`openspec/changes/scenario-harness/`](openspec/changes/scenario-harness/).
+> The requirements are in [`openspec/specs/`](openspec/specs/), and the design is in
+> [the archived change](openspec/changes/archive/2026-12-22-scenario-harness/design.md).
 
 Like [episodes-bench](https://github.com/nodelogicau/episodes-bench), this measures a system: an
 agent, taught only by what an implementation's MCP server says, using the tools that server
