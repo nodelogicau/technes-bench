@@ -350,13 +350,27 @@ func written(c run.Call) string {
 	return workspace.ShortName(r.Skill)
 }
 
+// nothingAsserted reports whether the claims server answered that it recorded
+// nothing, as claim_assert_new does when the claim is there already. The
+// answer is a line of text and then its JSON.
+func nothingAsserted(c run.Call) bool {
+	_, body, ok := strings.Cut(c.Result, "\n")
+	if !ok {
+		body = c.Result
+	}
+	var r struct {
+		Asserted *bool `json:"asserted"`
+	}
+	return !c.IsError && json.Unmarshal([]byte(body), &r) == nil && r.Asserted != nil && !*r.Asserted
+}
+
 // classify returns the write a call makes, or ok false for one that writes
 // nothing the bench scores.
 func classify(c run.Call) (w Write, ok bool) {
 	w = Write{Exchange: c.Exchange, Order: c.Order, Tool: c.Tool, Code: c.Code}
 	if c.Server == impl.ServerClaims {
 		w.Write = scenario.LicenceClaims
-		return w, !c.ReadOnly
+		return w, !c.ReadOnly && !nothingAsserted(c)
 	}
 	if c.Server != impl.ServerTechnes {
 		return w, false
