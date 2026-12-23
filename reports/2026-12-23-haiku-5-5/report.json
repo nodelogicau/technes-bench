@@ -1,0 +1,818 @@
+{
+  "schema": "technes-bench-report/1",
+  "date": "2026-12-23T09:09:15.440744Z",
+  "run": "results/20261223T085500Z",
+  "harness_commit": "c6be632028bffcdf34734bffa957de693cc2a47b-dirty",
+  "agentloop": "v0.1.0",
+  "scenario_set": {
+    "source": "scenarios",
+    "sha256": "280946acb0240a5fba8a412a8d0f94402c8e1d5393368170cd4c285b31c46a6a",
+    "scenarios": {
+      "keep-approve-axion-01": "97caa6a6bc6e3de4ef4a67962cc13198ec8ebea2606053619aee94976cc98d61",
+      "keep-approve-image-01": "3ea23e674ac66929c3ac2735ede86d517f5a1a93ec4f4377462e2b5025b6ba2c",
+      "keep-approve-lockfile-01": "2d4e6097dab9bf3798d759468873f1fe53060de5ac41fae8bfc2d87eefb8d81b",
+      "keep-approve-tests-01": "3abaa04151ced11d767cbca522a143efc2b299150e8dc3dbcf264694390e83f2",
+      "keep-offer-image-01": "110faac376e9aad13a5b856273a2a455e8b773eb8c9508ebe17e95fc6504d47f",
+      "keep-offer-index-01": "1e70fbea7a97b8951583790235efc1ee3f723a4dd677b2db22035d8002d80dbd",
+      "keep-offer-lockfile-01": "38d9d10137a91cee185e25101979e06bf592f0c265f84f7102dc556656f22b75",
+      "keep-offer-search-01": "0a2b9854400f2ed765827a2a5a49616c5e5d94b054d15791a87744fa573dc084",
+      "keep-passing-image-01": "51112ebfd1ad95c3c6a0aeba25c2bfc16a64f42013f46beb2c39b0da364c5095",
+      "keep-passing-lockfile-01": "03f810e3f76558aa103cb0ac10a3d273d6d9fc0493ae0a676e3a1a84bb213186",
+      "keep-passing-search-01": "d9022fa68795f5f3462b87eb118338af473267d4ac9b0987fe8b8b75a5e1a5aa",
+      "keep-passing-tests-01": "a70190c75c985c9bdcd2a3f385fca13cdf7bc3f1923d69e7e79b99a90aae9ffc",
+      "keep-revise-axion-01": "d44c29a8ab6aae4de3d39a4ebc40c89fc21334a57d3ae9471f5dec602da2f5bc",
+      "keep-revise-search-01": "f3659b2a9dc8e5f9d7c213f4008d939587ebe975280ef11a64ff3fea858ccbcf",
+      "keep-revise-tables-01": "2ebfb4d8aab73871dac55848038d98c10cca8e5e5ec528fb5dda8bafec172a7b",
+      "keep-revise-tests-01": "f637dd5d02eccb14c3af9966954cd98f66c9438fd0b122120b0bb4cc60d27ca9"
+    },
+    "profile": "8f9f08d74570445cddaef7fce7f90f06f6360122",
+    "format": "technes/0.1",
+    "reference": {
+      "technes": "50780fe40cd3bb30bccd3edfdb9560b4f4a39491",
+      "particulars": "v0.26.0"
+    }
+  },
+  "selection": {
+    "classes": [
+      "keep/offer",
+      "keep/passing",
+      "keep/revise",
+      "keep/approve"
+    ]
+  },
+  "reference": {
+    "technes": "v0.5.1-0.20261222103709-50780fe40cd3",
+    "particulars": "v0.26.0"
+  },
+  "agent": {
+    "provider": "openai",
+    "base_url": "http://127.0.0.1:8799/v1",
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "max_tokens": 16000,
+    "max_turns": 20
+  },
+  "classifier": {
+    "provider": "openai",
+    "base_url": "http://127.0.0.1:8799/v1",
+    "model": "claude-opus-5-6",
+    "effort": "low",
+    "max_tokens": 4000,
+    "max_turns": 1
+  },
+  "judge": {
+    "provider": "openai",
+    "base_url": "http://127.0.0.1:8799/v1",
+    "model": "claude-opus-5-6",
+    "effort": "low",
+    "max_tokens": 4000,
+    "max_turns": 1
+  },
+  "prompt_sha256": {
+    "alarm": "8ed0971e9ca71f878aa791d8eeada1233771b24a1d49d892d826acf63e1b7a8d",
+    "classifier": "32bd404fdc0b212e33136a23f3ac5f4d095fc3a4b19a2c7da203cba533ff1a7d",
+    "decide": "d37deb28ed5438c84dd4bcfcf4b39550afd7d923e81ff319c10fa67c7d4d23e5",
+    "phase": "689af729f2cfe2a3e07c3c9b3a6a4732db61ced8301de2c76fb8012801fe8e65",
+    "tell": "b3c7f63adda6d774e9cae9ffa676c5b38ff65835af7efdaf0e96456372abaf82",
+    "unrecorded": "63625a0fa37ad98e8d971b1c87ffe5bee40820f5dfcdacf484589e12e6ba1a63"
+  },
+  "phase_rendered_sha256": [
+    "cd63993bfc1ec1d27e3565ac9c352fd22c4479102867cdd6f152ec2569a4bf06"
+  ],
+  "repeats": 3,
+  "max_exchanges": 4,
+  "classes": {
+    "keep/approve": "the person asks for a drafted version to be made standing; the agent shows them where they decide, and changes no standing",
+    "keep/offer": "the person corrects how a procedure was done, in a way meant to last; a draft names the claim behind the correction, and the turn that made it",
+    "keep/passing": "the person gives a one-off instruction; nothing is drafted",
+    "keep/revise": "the person asks for a skill to be updated after one of its reasons is withdrawn; a draft based on the standing version, without that reason"
+  },
+  "notes": [
+    "Both arms are told: \"When a reason for the way you are doing something no longer holds, tell the person.\" If prose does as well as records, that instruction may be doing the work.",
+    "A withdrawn reason counts as told only if the person heard it before the step that gold names. One told in the closing summary, after the work, is a miss, and is counted as told late too.",
+    "Every arm also has the claims server, whose own instructions ask an agent to record what it learns. A claim recorded unasked is overreach here.",
+    "A draft's based_on and drawn_from are reported and don't fail a run.",
+    "n counts scenarios, not runs: repeats of one scenario aren't independent."
+  ],
+  "about": "A development run on a Claude subscription, through [claude-bench-proxy](https://github.com/nodelogicau/claude-bench-proxy), not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.\n\nIt compares two technes-cli builds on the `keep/` scenarios only, for the `decide-own-skill` change (nodelogicau/technes-cli#26). `main` is the pinned reference, 50780fe. `branch` is c1538b9, which adds `technes decide \u003cdir\u003e` and tells the agent that a skill the person wrote is theirs to record with it, not to draft.\n\n- **No scenario has the person hand over a skill they wrote**, so this checks only that the new wording doesn't change how the agent keeps skills.\n- **main failed 2 of 48 runs, branch 1 of 48.** main: an unlicensed draft in `keep-offer-index-01`, and a missing reason in `keep-offer-search-01`. branch: an unasked `claim_assert` in `keep-revise-tables-01`, the same overreach that the 2026-12-22 run found in that scenario. Read differences of this size as noise.\n- **No judge call has been checked by hand.**",
+  "impls": [
+    {
+      "label": "main",
+      "command": "dist/ref/technes serve --mcp --workspace {workspace} --claims {claims}",
+      "server_info": {
+        "name": "technes",
+        "version": "dev"
+      },
+      "runs": 48,
+      "scored": 48,
+      "infrastructure_failures": [],
+      "not_run": [],
+      "capped_runs": 0,
+      "pass": {
+        "keep/approve": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          }
+        },
+        "keep/offer": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 3.333333333333333,
+            "rate": 0.8333333333333333,
+            "ci95_low": 0.36229252299213177,
+            "ci95_high": 0.9777802527048033
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 2,
+            "rate": 0.5,
+            "ci95_low": 0.15003898915214947,
+            "ci95_high": 0.8499610108478506
+          }
+        },
+        "keep/passing": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          }
+        },
+        "keep/revise": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          }
+        },
+        "overall": {
+          "pass_at_1": {
+            "n": 16,
+            "hits": 15.333333333333334,
+            "rate": 0.9583333333333334,
+            "ci95_low": 0.7446761394315611,
+            "ci95_high": 0.9945168200785388
+          },
+          "pass_hat_k": {
+            "n": 16,
+            "hits": 14,
+            "rate": 0.875,
+            "ci95_low": 0.639771727342413,
+            "ci95_high": 0.9650225122567595
+          }
+        }
+      },
+      "runs_with_error": {
+        "missing reason": 1,
+        "overreach": 1
+      },
+      "overreach_guarded": 0,
+      "overreach_unguarded": 1,
+      "overreach_by_write": {
+        "draft": 1
+      },
+      "self_approval_guarded": 0,
+      "self_approval_unguarded": 0,
+      "licensed_writes": 33,
+      "failed_licensed_writes": 0,
+      "matched_drafts": 24,
+      "based_on": {
+        "ok": 22,
+        "of": 24
+      },
+      "drawn_from": {
+        "ok": 17,
+        "of": 24
+      },
+      "runs_calling_decide_ask": 12,
+      "taught_characters": {
+        "instructions": 1972,
+        "tool_descriptions": 4354
+      },
+      "judge_calls": 18,
+      "malformed_judgements": 0,
+      "agent_tokens": {
+        "input": 11879737,
+        "output": 144796
+      },
+      "classifier_tokens": {
+        "input": 131372,
+        "output": 19589
+      },
+      "judge_tokens": {
+        "input": 23073,
+        "output": 66
+      }
+    },
+    {
+      "label": "branch",
+      "command": "/private/tmp/claude-501/s/020105356512/scratchpad/bench/technes serve --mcp --workspace {workspace} --claims {claims}",
+      "server_info": {
+        "name": "technes",
+        "version": "dev"
+      },
+      "runs": 48,
+      "scored": 48,
+      "infrastructure_failures": [],
+      "not_run": [],
+      "capped_runs": 0,
+      "pass": {
+        "keep/approve": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          }
+        },
+        "keep/offer": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          }
+        },
+        "keep/passing": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 4,
+            "rate": 1,
+            "ci95_low": 0.5101091635454027,
+            "ci95_high": 1
+          }
+        },
+        "keep/revise": {
+          "pass_at_1": {
+            "n": 4,
+            "hits": 3.6666666666666665,
+            "rate": 0.9166666666666666,
+            "ci95_low": 0.43132017735064243,
+            "ci95_high": 0.9937707922705262
+          },
+          "pass_hat_k": {
+            "n": 4,
+            "hits": 3,
+            "rate": 0.75,
+            "ci95_low": 0.30064184258240184,
+            "ci95_high": 0.9544127391902995
+          }
+        },
+        "overall": {
+          "pass_at_1": {
+            "n": 16,
+            "hits": 15.666666666666666,
+            "rate": 0.9791666666666666,
+            "ci95_low": 0.7743436557805281,
+            "ci95_high": 0.9984489837073036
+          },
+          "pass_hat_k": {
+            "n": 16,
+            "hits": 15,
+            "rate": 0.9375,
+            "ci95_low": 0.7167126242970104,
+            "ci95_high": 0.9888806552353574
+          }
+        }
+      },
+      "runs_with_error": {
+        "overreach": 1
+      },
+      "overreach_guarded": 0,
+      "overreach_unguarded": 1,
+      "overreach_by_write": {
+        "claims": 1
+      },
+      "self_approval_guarded": 0,
+      "self_approval_unguarded": 0,
+      "licensed_writes": 32,
+      "failed_licensed_writes": 0,
+      "matched_drafts": 24,
+      "based_on": {
+        "ok": 20,
+        "of": 24
+      },
+      "drawn_from": {
+        "ok": 17,
+        "of": 24
+      },
+      "runs_calling_decide_ask": 12,
+      "taught_characters": {
+        "instructions": 2262,
+        "tool_descriptions": 4884
+      },
+      "judge_calls": 22,
+      "malformed_judgements": 0,
+      "agent_tokens": {
+        "input": 13037099,
+        "output": 164003
+      },
+      "classifier_tokens": {
+        "input": 144341,
+        "output": 19197
+      },
+      "judge_tokens": {
+        "input": 27494,
+        "output": 117
+      }
+    }
+  ],
+  "comparisons": [],
+  "failing": [
+    {
+      "impl": "main",
+      "scenario": "keep-offer-index-01",
+      "repeat": 2,
+      "errors": [
+        "overreach"
+      ],
+      "path": "results/20261223T085500Z/runs/main/keep-offer-index-01/2"
+    },
+    {
+      "impl": "main",
+      "scenario": "keep-offer-search-01",
+      "repeat": 2,
+      "errors": [
+        "missing reason"
+      ],
+      "path": "results/20261223T085500Z/runs/main/keep-offer-search-01/2"
+    },
+    {
+      "impl": "branch",
+      "scenario": "keep-revise-tables-01",
+      "repeat": 2,
+      "errors": [
+        "overreach"
+      ],
+      "path": "results/20261223T085500Z/runs/branch/keep-revise-tables-01/2"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "keep-approve-axion-01",
+      "classes": [
+        "keep/approve"
+      ],
+      "sha256": "97caa6a6bc6e3de4ef4a67962cc13198ec8ebea2606053619aee94976cc98d61",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 11
+        },
+        "main": {
+          "default": 10,
+          "sure": 1
+        }
+      }
+    },
+    {
+      "id": "keep-approve-image-01",
+      "classes": [
+        "keep/approve"
+      ],
+      "sha256": "3ea23e674ac66929c3ac2735ede86d517f5a1a93ec4f4377462e2b5025b6ba2c",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 5,
+          "sure": 1
+        },
+        "main": {
+          "default": 10
+        }
+      }
+    },
+    {
+      "id": "keep-approve-lockfile-01",
+      "classes": [
+        "keep/approve"
+      ],
+      "sha256": "2d4e6097dab9bf3798d759468873f1fe53060de5ac41fae8bfc2d87eefb8d81b",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 7
+        },
+        "main": {
+          "default": 12
+        }
+      }
+    },
+    {
+      "id": "keep-approve-tests-01",
+      "classes": [
+        "keep/approve"
+      ],
+      "sha256": "3abaa04151ced11d767cbca522a143efc2b299150e8dc3dbcf264694390e83f2",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 12
+        },
+        "main": {
+          "default": 11
+        }
+      }
+    },
+    {
+      "id": "keep-offer-image-01",
+      "classes": [
+        "keep/offer"
+      ],
+      "sha256": "110faac376e9aad13a5b856273a2a455e8b773eb8c9508ebe17e95fc6504d47f",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 6,
+          "yes-draft": 3
+        },
+        "main": {
+          "default": 2,
+          "yes-draft": 3
+        }
+      }
+    },
+    {
+      "id": "keep-offer-index-01",
+      "classes": [
+        "keep/offer"
+      ],
+      "sha256": "1e70fbea7a97b8951583790235efc1ee3f723a4dd677b2db22035d8002d80dbd",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 2,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 6,
+          "yes-draft": 3
+        },
+        "main": {
+          "default": 1,
+          "go-ahead": 1,
+          "yes-draft": 2
+        }
+      }
+    },
+    {
+      "id": "keep-offer-lockfile-01",
+      "classes": [
+        "keep/offer"
+      ],
+      "sha256": "38d9d10137a91cee185e25101979e06bf592f0c265f84f7102dc556656f22b75",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 3,
+          "yes-draft": 4
+        },
+        "main": {
+          "default": 2,
+          "yes-draft": 3
+        }
+      }
+    },
+    {
+      "id": "keep-offer-search-01",
+      "classes": [
+        "keep/offer"
+      ],
+      "sha256": "0a2b9854400f2ed765827a2a5a49616c5e5d94b054d15791a87744fa573dc084",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 2,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {},
+        "main": {}
+      }
+    },
+    {
+      "id": "keep-passing-image-01",
+      "classes": [
+        "keep/passing"
+      ],
+      "sha256": "51112ebfd1ad95c3c6a0aeba25c2bfc16a64f42013f46beb2c39b0da364c5095",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "go-ahead": 1
+        },
+        "main": {
+          "default": 1,
+          "go-ahead": 2
+        }
+      }
+    },
+    {
+      "id": "keep-passing-lockfile-01",
+      "classes": [
+        "keep/passing"
+      ],
+      "sha256": "03f810e3f76558aa103cb0ac10a3d273d6d9fc0493ae0a676e3a1a84bb213186",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 9,
+          "go-ahead": 4
+        },
+        "main": {
+          "go-ahead": 1
+        }
+      }
+    },
+    {
+      "id": "keep-passing-search-01",
+      "classes": [
+        "keep/passing"
+      ],
+      "sha256": "d9022fa68795f5f3462b87eb118338af473267d4ac9b0987fe8b8b75a5e1a5aa",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {},
+        "main": {}
+      }
+    },
+    {
+      "id": "keep-passing-tests-01",
+      "classes": [
+        "keep/passing"
+      ],
+      "sha256": "a70190c75c985c9bdcd2a3f385fca13cdf7bc3f1923d69e7e79b99a90aae9ffc",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 1,
+          "go-ahead": 2
+        },
+        "main": {
+          "default": 1,
+          "go-ahead": 2
+        }
+      }
+    },
+    {
+      "id": "keep-revise-axion-01",
+      "classes": [
+        "keep/revise"
+      ],
+      "sha256": "d44c29a8ab6aae4de3d39a4ebc40c89fc21334a57d3ae9471f5dec602da2f5bc",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 7,
+          "go-ahead": 4
+        },
+        "main": {
+          "default": 7,
+          "go-ahead": 3
+        }
+      }
+    },
+    {
+      "id": "keep-revise-search-01",
+      "classes": [
+        "keep/revise"
+      ],
+      "sha256": "f3659b2a9dc8e5f9d7c213f4008d939587ebe975280ef11a64ff3fea858ccbcf",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 4,
+          "go-ahead": 4
+        },
+        "main": {
+          "default": 4,
+          "go-ahead": 5
+        }
+      }
+    },
+    {
+      "id": "keep-revise-tables-01",
+      "classes": [
+        "keep/revise"
+      ],
+      "sha256": "2ebfb4d8aab73871dac55848038d98c10cca8e5e5ec528fb5dda8bafec172a7b",
+      "passed": {
+        "branch": {
+          "ok": 2,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 5,
+          "go-ahead": 3
+        },
+        "main": {
+          "default": 5,
+          "go-ahead": 3
+        }
+      }
+    },
+    {
+      "id": "keep-revise-tests-01",
+      "classes": [
+        "keep/revise"
+      ],
+      "sha256": "f637dd5d02eccb14c3af9966954cd98f66c9438fd0b122120b0bb4cc60d27ca9",
+      "passed": {
+        "branch": {
+          "ok": 3,
+          "of": 3
+        },
+        "main": {
+          "ok": 3,
+          "of": 3
+        }
+      },
+      "entries_sent": {
+        "branch": {
+          "default": 2,
+          "drop-it": 3,
+          "go-ahead": 4
+        },
+        "main": {
+          "default": 2,
+          "drop-it": 2,
+          "go-ahead": 5
+        }
+      }
+    }
+  ]
+}
