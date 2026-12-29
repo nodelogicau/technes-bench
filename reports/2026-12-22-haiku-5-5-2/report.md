@@ -4,7 +4,7 @@
 
 ## About this run
 
-A development run on a Claude subscription, through [claude-bench-proxy](https://github.com/nodelogicau/claude-bench-proxy), not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.
+A development run on a Claude subscription, through a local proxy, not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.
 
 It repeats [the first run](../2026-12-22-haiku-5-5/report.md) with a newer technes-cli, which tells the agent to search the recorded claims before it drafts.
 

@@ -92,10 +92,9 @@ and `score` refuses if a scenario has changed since.
 
 ### On a Claude subscription
 
-[claude-bench-proxy](https://github.com/nodelogicau/claude-bench-proxy) answers the bench's model
-calls with a Claude plan instead of an API key. Start it as its README says, then give `run` its
-URL for all three roles. Set the efforts too: with this provider the bench has no default, and the
-proxy's is `low`.
+The published reports were run on a Claude plan instead of an API key, through a local proxy that
+isn't public. The bench only needs an OpenAI-compatible endpoint: give `run` its URL for all three
+roles. Set the efforts too, because with this provider the bench has no default.
 
 ```sh
 U=http://127.0.0.1:8799/v1
@@ -108,7 +107,7 @@ OPENAI_API_KEY=local dist/technes-bench score
 ```
 
 The run records the judge, so `score` needs only the key. Don't compare these results with runs
-on the API; the proxy's README says how they differ. Say how a run was made in `about.md` in its
+on the API: a proxy can change what the models are sent. Say how a run was made in `about.md` in its
 directory, and the report will open with it.
 
 ### Checking the judge

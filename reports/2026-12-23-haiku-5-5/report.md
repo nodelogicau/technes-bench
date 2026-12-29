@@ -4,7 +4,7 @@
 
 ## About this run
 
-A development run on a Claude subscription, through [claude-bench-proxy](https://github.com/nodelogicau/claude-bench-proxy), not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.
+A development run on a Claude subscription, through a local proxy, not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.
 
 It compares two technes-cli builds on the `keep/` scenarios only, for the `decide-own-skill` change (nodelogicau/technes-cli#26). `main` is the pinned reference, 50780fe. `branch` is c1538b9, which adds `technes decide <dir>` and tells the agent that a skill the person wrote is theirs to record with it, not to draft.
 

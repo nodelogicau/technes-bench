@@ -4,7 +4,7 @@
 
 ## About this run
 
-A development run on a Claude subscription, through [claude-bench-proxy](https://github.com/nodelogicau/claude-bench-proxy), not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.
+A development run on a Claude subscription, through a local proxy, not on the API. Claude Code adds an environment note to every request, and the agent's thinking isn't kept between its tool calls. Both arms ran this way. Don't compare these numbers with an API run or quote them as one.
 
 - **The scripted git got `--amend` wrong.** `git log` went on listing the amended commit, which confused the agent. This touched the reference's 6 runs of `keep-offer-lockfile-01` and `keep-passing-lockfile-01`. The one deflation is among them, and may be the prop's fault. It is fixed since this run.
 - **The missing reasons are the agent's.** In `keep/offer` the claim behind the person's correction is in the claims workspace, and `claim_find` was offered. The agent never searched for it.
